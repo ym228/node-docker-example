@@ -1,10 +1,9 @@
-FROM node:6.11-alpine
+FROM node:18-alpine
 
 WORKDIR /app
 
 COPY . /app/
 
-RUN npm config set registry http://nexus.daocloud.io/repository/daocloud-npm
 RUN npm install
 
 EXPOSE 3000
